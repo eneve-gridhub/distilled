@@ -643,3 +643,13 @@ shallow = true
 	url = https://github.com/distilled-mirror/spec-mirror-telegram.git
 	ignore = dirty
 	shallow = true
+[submodule "packages/bitrise/specs/spec-mirror-bitrise"]
+	path = packages/bitrise/specs/spec-mirror-bitrise
+	url = https://github.com/distilled-mirror/spec-mirror-bitrise.git
+	ignore = dirty
+	shallow = true
+[submodule "packages/app-store-connect/specs/spec-mirror-app-store-connect"]
+	path = packages/app-store-connect/specs/spec-mirror-app-store-connect
+	url = https://github.com/distilled-mirror/spec-mirror-app-store-connect.git
+	ignore = dirty
+	shallow = true
